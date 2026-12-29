@@ -55,3 +55,9 @@ You can combine these flags:
 - **PostgreSQL**: `postgres` / `postgres`
 - **pgAdmin**: `admin@admin.com` / `admin`
 - **MinIO**: `admin` / `admin123`
+
+## License
+
+Copyright (c) 2026 karume-labs.
+
+This project is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0). See the [LICENSE](LICENSE) file for the full terms, including the restriction on AI training.
